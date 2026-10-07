@@ -8,7 +8,8 @@
   --navy-tag:#1f3d63;
   --coral:#df6b43;
   --red:#b3261e;
-  --green:#8baf84;
+  --green:#4f7a4a;
+  --font-head:'Rubik','Assistant',Arial,sans-serif;
   --nav-blue:#0094ff;
   --gray-section:#aaaaaa;
   --footer:#2a2a2a;
@@ -28,7 +29,8 @@ body{
 }
 img,video{max-width:100%;display:block;}
 a{color:var(--navy);}
-h1,h2,h3{margin:0 0 .5em;line-height:1.35;color:var(--navy);}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.35;color:var(--navy);font-family:var(--font-head);}
+.page-title,.page-sub,.jump-links a,.headline,.vision,.vision-h,.big-quote,.footer-phone .num{font-family:var(--font-head);}
 
 /* highlight colors, usable anywhere */
 .coral{color:var(--coral);}
@@ -251,7 +253,7 @@ form.contact button:disabled{opacity:.6;cursor:wait;}
 
 /* ---------- Testimonials ---------- */
 .testimonials{background:var(--gray-section);padding:44px 0;}
-.testimonials h2{text-align:center;color:#fff;font-size:30px;font-weight:700;margin-bottom:28px;}
+.testimonials h2{text-align:center;color:var(--navy);font-size:30px;font-weight:700;margin-bottom:28px;}
 .testi-grid{max-width:var(--maxw);margin:0 auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);}
 .testi-grid blockquote{margin:0;padding:0 26px;font-size:18px;line-height:1.7;color:var(--navy);text-align:center;}
 .testi-grid blockquote + blockquote{border-inline-start:2px solid #fff;}

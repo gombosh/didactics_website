@@ -55,17 +55,5 @@
 # שבוע-הנערה-הישראלית-חלק-2
 /single-post/%D7%A9%D7%91%D7%95%D7%A2-%D7%94%D7%A0%D7%A2%D7%A8%D7%94-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA-%D7%97%D7%9C%D7%A7-2 /blog/israeli-girl-week-part-2 301
 
-# Dated posts again, matched by date alone
-/single-post/2014/12/03/* /blog/helping-with-learning-difficulties 301
-/single-post/2014/12/14/* /blog/sound-games 301
-/single-post/2014/12/24/* /blog/homework-afternoons 301
-/single-post/2015/01/04/* /blog/fairies-meaningful-learning 301
-/single-post/2015/01/19/* /blog/journey-to-success 301
-/single-post/2015/01/27/* /blog/with-you-through-assessment 301
-/single-post/2015/02/03/* /blog/tu-bishvat 301
-/single-post/2015/02/08/* /blog/warms-my-heart 301
-/single-post/2015/02/16/* /blog/ima-hey-or-ayin 301
-/single-post/2015/02/19/* /blog/spelling-mistakes-tips 301
-
 # Any other old post address
 /single-post/* /blog 301

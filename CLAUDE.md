@@ -16,8 +16,8 @@ Open http://localhost:8000. `.claude/launch.json` defines this as the `static` p
 
 ## Architecture
 
-- **One HTML file per page** at the repo root (`index`, `about`, `services`, `mentoring`, `workshops`, `blog`, `contact`, `directions`). All pages share one stylesheet, `styles.css`. Images live in `assets/`, which were exported from the Wix site.
-- **The header, nav, and footer are duplicated in every page** because there are no templates or includes. A change to the nav, footer, phone number, or social links has to be made in all 8 files. Each page marks its own nav link with `class="active"`.
+- **One HTML file per page** at the repo root (`index`, `about`, `services`, `mentoring`, `workshops`, `hebrew-lessons`, `blog`, `contact`, `directions`). All pages share one stylesheet, `styles.css`. Images live in `assets/`, which were exported from the Wix site.
+- **The header, nav, and footer are duplicated in every page** because there are no templates or includes. A change to the nav, footer, phone number, or social links has to be made in all 9 files and in `blog/`. Each page marks its own nav link with `class="active"`; `hebrew-lessons.html` is not in the menu and marks the services link. It also has an English section (`lang="en" dir="ltr"`).
 - **The content is Hebrew, right to left.** Every page uses `<html lang="he" dir="rtl">`. Use logical properties such as `padding-inline-start` for anything direction-sensitive, and keep new copy in Hebrew unless asked otherwise.
 - **Page backgrounds** are chosen with a class on `<body>`: `bg-yellow` (adds the tiled `doodle-bg.png` pattern), `bg-blue`, or `bg-plain`. The brand colors are CSS variables in `:root` in `styles.css` (`--navy`, `--coral`, `--green`, `--yellow`, `--blue`, `--cream`).
 - **Fonts:** Assistant only, loaded from Google Fonts in each page's `<head>`.

@@ -12,7 +12,7 @@ Static HTML/CSS rebuild of the original Wix site
 |---|---|
 | `index.html` | בית (home) |
 | `about.html` | אודות |
-| `services.html` | שירותים – הוראה מתקנת · אבחון דידקטי · מבדק MOXO |
+| `services.html` | שירותים – הוראה מתקנת · אבחון דידקטי |
 | `mentoring.html` | תכנית ליווי למורות |
 | `workshops.html` | סדנאות |
 | `blog.html` | בלוג (index of the 22 posts in `blog/`; `blog/archive.html` lists them by tag and month) |

@@ -76,6 +76,7 @@ section{padding:44px 0;}
   text-align:center;font-size:36px;font-weight:700;color:var(--red);
   margin:10px 0 8px;
 }
+.home-title{margin:34px 0 0;}
 .page-sub{text-align:center;font-size:26px;font-weight:700;color:var(--red);margin:0 0 30px;}
 .page-title.boxed{
   display:table;margin:10px auto 8px;position:relative;
@@ -140,6 +141,7 @@ section{padding:44px 0;}
 .content-grid.half{grid-template-columns:1fr 1fr;}
 .content-grid img{width:100%;box-shadow:0 3px 12px rgba(0,0,0,.18);}
 .framed{border:6px solid #fff;box-shadow:0 3px 12px rgba(0,0,0,.18);}
+.prose h1{font-size:30px;margin-top:.6em;}
 .prose h2{font-size:26px;margin-top:1.2em;}
 .prose h3{font-size:21px;color:var(--red);margin-top:1.3em;}
 .prose ul{padding-inline-start:1.3em;}
@@ -222,7 +224,8 @@ form.contact button:disabled{opacity:.6;cursor:wait;}
 .post h1{font-size:34px;color:var(--navy);margin:6px 0 4px;}
 .post-back{margin:0 0 10px;font-size:15px;}
 .post-back a{color:var(--coral);text-decoration:none;font-weight:700;}
-.post-meta{color:#777;font-size:15px;margin:0 0 20px;}
+.post-meta{color:#666;font-size:15px;margin:0 0 20px;}
+.post-meta a{color:inherit;}
 .post-cover{width:100%;max-height:520px;object-fit:contain;background:#fff;border:6px solid #fff;box-shadow:0 3px 12px rgba(0,0,0,.15);margin-bottom:26px;}
 .post-body{font-size:19px;line-height:1.8;color:#222;}
 .post-body p{margin:0 0 .35em;}
@@ -239,12 +242,12 @@ form.contact button:disabled{opacity:.6;cursor:wait;}
 .archive .muted{color:#888;font-size:14px;}
 .archive :target{background:#fff6c7;}
 .post-card .body{padding:14px 16px;flex:1;display:flex;flex-direction:column;}
-.post-card h3{font-size:17px;margin:0 0 8px;}
-.post-card h3 a{text-decoration:none;}
+.post-card h2{font-size:17px;margin:0 0 8px;}
+.post-card h2 a{text-decoration:none;}
 .post-card p{font-size:14px;color:#555;margin:0 0 12px;flex:1;}
 .post-card .meta{font-size:12px;color:#999;}
 .post-card a.more{margin-top:10px;font-weight:700;color:var(--coral);text-decoration:none;font-size:14px;}
-.sidebar h4{color:var(--navy);border-bottom:2px solid var(--coral);padding-bottom:6px;margin-top:0;}
+.sidebar h2{font-size:18px;color:var(--navy);border-bottom:2px solid var(--coral);padding-bottom:6px;margin-top:0;}
 .sidebar ul{list-style:none;padding:0;margin:0 0 26px;font-size:14px;}
 .sidebar li{padding:5px 0;border-bottom:1px solid #e7dcae;}
 .sidebar li a{text-decoration:none;}

@@ -1,0 +1,36 @@
+# Old Wix addresses -> their pages on this site. Read by Cloudflare; not served as a page.
+
+# Pages
+/howtogetthere /directions 301
+/blank /workshops 301
+/first-graders /workshops#first-grade 301
+/blank-1 /mentoring 301
+/untitled /services 301
+/learn /services 301
+
+# Blog posts
+/single-post/2014/12/03/איך-נוכל-לעזור-לילד-שלנו-בהתמודדות-עם-קשיי-למידה /blog/helping-with-learning-difficulties 301
+/single-post/2014/12/14/-משחקי-צלילים-לפיתוח-המודעות-הפונולוגית-ולהנאה-עם-היקירים-שלנו /blog/sound-games 301
+/single-post/2014/12/24/מותשים-מעוד-אחר-צהריים-של-הכנת-שיעורי-בית-הכנסו-לכאן /blog/homework-afternoons 301
+/single-post/2015/01/04/על-פיות-הוראה-ולמידה-משמעותית /blog/fairies-meaningful-learning 301
+/single-post/2015/01/19/יוצאים-יחד-למסע-אל-ההצלחה /blog/journey-to-success 301
+/single-post/2015/01/27/איתכם-לאורך-תהליך-האבחון-וגם-אחריו /blog/with-you-through-assessment 301
+/single-post/2015/02/03/טו-בשבט-הגיע /blog/tu-bishvat 301
+/single-post/2015/02/08/מחמם-לי-את-הלב-כל-פעם-מחדש /blog/warms-my-heart 301
+/single-post/2015/02/16/אמא-כותבים-עם-ה-או-עם-ע /blog/ima-hey-or-ayin 301
+/single-post/2015/02/19/בהמשך-לפוסט-בנושא-שגיאות-כתיב-טיפים /blog/spelling-mistakes-tips 301
+/single-post/ביטחון-עצמי /blog/self-confidence 301
+/single-post/יצירתיות /blog/creativity 301
+/single-post/סבלנות /blog/patience 301
+/single-post/_אומץ /blog/courage 301
+/single-post/סקרנות /blog/curiosity 301
+/single-post/_שמחה /blog/joy 301
+/single-post/אחריות /blog/responsibility 301
+/single-post/אופטימיות /blog/optimism 301
+/single-post/מעבירה-את-זה-הלאה /blog/passing-it-on 301
+/single-post/פאנל-בוגרות-2021-אבחון-וטיפול-בלקויות-למידה-האוניברסיטה-העברית /blog/alumni-panel-2021 301
+/single-post/שבוע-הנערה-הישראלית-2021 /blog/israeli-girl-week-2021 301
+/single-post/שבוע-הנערה-הישראלית-חלק-2 /blog/israeli-girl-week-part-2 301
+
+# Any other old post address
+/single-post/* /blog 301

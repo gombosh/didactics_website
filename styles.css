@@ -8,7 +8,8 @@
   --navy-tag:#1f3d63;
   --coral:#df6b43;
   --red:#b3261e;
-  --green:#8baf84;
+  --green:#4f7a4a;
+  --font-head:'Rubik','Assistant',Arial,sans-serif;
   --nav-blue:#0094ff;
   --gray-section:#aaaaaa;
   --footer:#2a2a2a;
@@ -23,12 +24,13 @@ body{
   font-family:'Assistant','Heebo',Arial,sans-serif;
   color:var(--text);
   background:var(--yellow);
-  line-height:1.75;
+  line-height:1.6;
   font-size:18px;
 }
 img,video{max-width:100%;display:block;}
 a{color:var(--navy);}
-h1,h2,h3{margin:0 0 .5em;line-height:1.35;color:var(--navy);}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.35;color:var(--navy);font-family:var(--font-head);}
+.page-title,.page-sub,.jump-links a,.headline,.vision,.vision-h,.big-quote,.footer-phone .num{font-family:var(--font-head);}
 
 /* highlight colors, usable anywhere */
 .coral{color:var(--coral);}
@@ -41,13 +43,14 @@ h1,h2,h3{margin:0 0 .5em;line-height:1.35;color:var(--navy);}
 .divider{border:0;border-top:2px solid var(--navy);width:60%;margin:18px auto;opacity:.7;}
 
 /* page background variants (set on <body class="..."> ) */
-body.bg-yellow{background-color:var(--yellow);}
 body.bg-blue{background-color:var(--blue);}
 body.bg-plain{background-color:#f4f7f8;}
-body.bg-yellow main,body.bg-yellow{
-  background-image:url("assets/doodle-bg.png");
-  background-size:300px 300px;
-  background-blend-mode:multiply;
+/* One doodle layer, softened by a translucent yellow wash so it stays a texture, not noise. */
+body.bg-yellow{
+  background-color:var(--yellow);
+  background-image:linear-gradient(rgba(255,239,173,.5),rgba(255,239,173,.5)),url("assets/doodle-bg.png");
+  background-size:auto,300px 300px;
+  background-blend-mode:normal,multiply;
 }
 
 /* ---------- Header ---------- */
@@ -70,7 +73,7 @@ nav.mainnav a.active{color:var(--green);}
 main{padding-bottom:10px;}
 section{padding:44px 0;}
 .page-title{
-  text-align:center;font-size:32px;font-weight:700;color:var(--red);
+  text-align:center;font-size:36px;font-weight:700;color:var(--red);
   margin:10px 0 8px;
 }
 .page-sub{text-align:center;font-size:26px;font-weight:700;color:var(--red);margin:0 0 30px;}
@@ -87,7 +90,7 @@ section{padding:44px 0;}
 
 /* in-page jump links (services, workshops) */
 .jump-links{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px 30px;margin:0 0 36px;}
-.jump-links a{color:var(--red);font-size:28px;font-weight:700;text-decoration:underline;text-underline-offset:5px;}
+.jump-links a{color:var(--red);font-size:26px;font-weight:700;text-decoration:underline;text-underline-offset:5px;}
 .jump-links a:hover{color:var(--coral);}
 
 /* ---------- Home: services row ---------- */
@@ -101,6 +104,7 @@ section{padding:44px 0;}
   position:relative;margin-top:16px;margin-left:19px;
   background:var(--navy-tag);color:#fff;font-weight:700;font-size:15px;
   text-align:center;padding:9px 14px;
+  border-radius:0 6px 6px 0;filter:drop-shadow(0 2px 3px rgba(0,0,0,.22));
 }
 .service .tag::before{ /* arrow on the left, pointing left */
   content:"";position:absolute;right:100%;top:0;
@@ -209,8 +213,8 @@ form.contact button:disabled{opacity:.6;cursor:wait;}
 /* ---------- Blog ---------- */
 .blog-layout{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:start;}
 .posts{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
-.post-card{background:#fff;border:1px solid #e7dcae;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
-.post-card:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.12);}
+.post-card{background:#fff;border:1px solid #e7dcae;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .25s,box-shadow .25s;}
+.post-card:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(0,0,0,.16);}
 .post-card > a img{width:100%;height:170px;object-fit:cover;}
 
 /* single post (blog/*.html) */
@@ -251,7 +255,7 @@ form.contact button:disabled{opacity:.6;cursor:wait;}
 
 /* ---------- Testimonials ---------- */
 .testimonials{background:var(--gray-section);padding:44px 0;}
-.testimonials h2{text-align:center;color:#fff;font-size:30px;font-weight:700;margin-bottom:28px;}
+.testimonials h2{text-align:center;color:var(--navy);font-size:30px;font-weight:700;margin-bottom:28px;}
 .testi-grid{max-width:var(--maxw);margin:0 auto;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);}
 .testi-grid blockquote{margin:0;padding:0 26px;font-size:18px;line-height:1.7;color:var(--navy);text-align:center;}
 .testi-grid blockquote + blockquote{border-inline-start:2px solid #fff;}
@@ -298,6 +302,7 @@ footer{background:var(--footer);color:#e8e8e8;padding:34px 0;}
   .service img{height:220px;}
   nav.mainnav ul{gap:10px 14px;font-size:18px;justify-content:center;}
   .jump-links a{font-size:22px;}
+  .page-title{font-size:28px;}
   .headline{font-size:24px;}
   .big-quote{font-size:20px;}
   .contact-intro .bird{display:none;}
